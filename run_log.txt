@@ -6804,3 +6804,47 @@
 2026-12-16 05:27:36,800 [INFO] Integrity: OK
 2026-12-16 05:27:36,800 [INFO] Daily run complete: 329s | 0 entries | 0 exits
 2026-12-16 05:27:36,812 [INFO] ═══ MKK AUTOMATION COMPLETE | success=True ═══
+2026-12-16 20:24:16,241 [INFO] ═══ MKK AUTOMATION START | mode=DAILY | 2026-12-16T20:24:16.241483 ═══
+2026-12-16 20:24:16,247 [INFO] DB connected: mkk_system.db
+2026-12-16 20:24:17,441 [INFO] Benchmarks loaded: n50=True n500=True mid=True
+2026-12-16 20:24:17,442 [INFO] Regime: BULL (score=95)
+2026-12-16 20:24:17,445 [INFO] Universe: 2190 tickers
+2026-12-16 20:24:17,446 [INFO] Processing exits for 2 open trades...
+2026-12-16 20:24:17,839 [INFO] Paper exit: EXIT_PAPER_RKFORGE_20261208_203207_202417 | T1_HIT | R=0.41
+2026-12-16 20:24:17,988 [INFO] Exits processed: 0
+2026-12-16 20:24:17,991 [INFO] Computing sector heatmap...
+2026-12-16 20:24:18,465 [INFO] Scan start: 2190 stocks | BULL
+2026-12-16 20:25:19,871 [INFO]   Progress: 250/2190 setups=0 1.0min
+2026-12-16 20:26:20,321 [INFO]   Progress: 500/2190 setups=0 2.0min
+2026-12-16 20:27:15,160 [INFO]   Progress: 750/2190 setups=0 2.9min
+2026-12-16 20:28:11,178 [INFO]   Progress: 1000/2190 setups=0 3.9min
+2026-12-16 20:29:06,262 [INFO]   Progress: 1250/2190 setups=0 4.8min
+2026-12-16 20:29:57,934 [INFO]   Progress: 1500/2190 setups=0 5.7min
+2026-12-16 20:30:53,761 [INFO]   Progress: 1750/2190 setups=0 6.6min
+2026-12-16 20:31:49,208 [INFO]   Progress: 2000/2190 setups=0 7.5min
+2026-12-16 20:32:31,881 [INFO] Scan done: 0 setups in 8.2min
+2026-12-16 20:32:31,881 [INFO] ── SCAN FUNNEL ─────────────────────────────────────────
+2026-12-16 20:32:31,881 [INFO]   Total scanned    : 2190
+2026-12-16 20:32:31,881 [INFO]   Data failed      : 28
+2026-12-16 20:32:31,881 [INFO]   Price/vol pass   : 742
+2026-12-16 20:32:31,881 [INFO]   Trend pass       : 72
+2026-12-16 20:32:31,881 [INFO]   Consolidation    : 51
+2026-12-16 20:32:31,881 [INFO]   Momentum         : 44
+2026-12-16 20:32:31,881 [INFO]   RS pass          : 17
+2026-12-16 20:32:31,881 [INFO]   RS slope pass    : 6
+2026-12-16 20:32:31,881 [INFO]   VCP pass         : 3
+2026-12-16 20:32:31,881 [INFO]   Corr filtered    : 0
+2026-12-16 20:32:31,881 [INFO]   Sector blocked   : 0
+2026-12-16 20:32:31,881 [INFO]   Macro blackout   : 3
+2026-12-16 20:32:31,882 [INFO]   Score filtered   : 0
+2026-12-16 20:32:31,882 [INFO]   Heat blocked     : 0
+2026-12-16 20:32:31,882 [INFO]   ELITE SETUPS     : 0
+2026-12-16 20:32:31,882 [INFO] ────────────────────────────────────────────────────────
+2026-12-16 20:32:31,882 [INFO] Computing sector heatmap...
+2026-12-16 20:32:31,886 [INFO] Saved 0 results to DB
+2026-12-16 20:32:31,908 [INFO] All entries blocked: macro blackout — FOMC on 2026-12-16 (±1d blackout)
+2026-12-16 20:32:32,032 [INFO] Portfolio snapshot: deployed=₹75,275 unreal=₹2,760 heat=0.8%
+2026-12-16 20:32:33,496 [INFO] Email sent: MKK Paper Trading | 2026-12-16 | BULL | 0 entries | 0 exits
+2026-12-16 20:32:33,498 [INFO] Integrity: OK
+2026-12-16 20:32:33,498 [INFO] Daily run complete: 497s | 0 entries | 0 exits
+2026-12-16 20:32:33,500 [INFO] ═══ MKK AUTOMATION COMPLETE | success=True ═══
